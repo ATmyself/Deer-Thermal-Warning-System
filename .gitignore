@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project - large / generated
+raw-video.mp4
+raw_frames/
+deduplicated_frames/
+pre_annotated_yolo/
+pre_annotated_labelme/
+runs/
+save_data/
+alerts.log
+
+# Virtual environment
+.venv/
